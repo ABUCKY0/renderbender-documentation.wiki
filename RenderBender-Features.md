@@ -9,8 +9,9 @@ The search bar is pretty self-explanatory. You use it to find stuff. If you can'
 #### Import Old CE Preset - Import a Cheat Engine Preset
 #### Attach To Target Process - Connect to Minecraft
 #### Restart Target Process - Restart Minecraft
-#### Prefrences - ![image](https://user-images.githubusercontent.com/81783950/185435662-2c455788-29c4-495a-befa-5d4ee2b0a017.png | width=100 )
+#### Prefrences -
 
+ <img src="https://user-images.githubusercontent.com/81783950/185435662-2c455788-29c4-495a-befa-5d4ee2b0a017.png" width="25%">
 
 
 
