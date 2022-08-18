@@ -5,6 +5,4 @@ The search bar is pretty self-explanatory. You use it to find stuff. If you can'
 
 # **Light Absorption/Scattering Tab**
 
-### Should it sort like this
-* This
-`This`
+
