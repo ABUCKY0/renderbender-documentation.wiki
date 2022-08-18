@@ -1,4 +1,4 @@
-Welcome to the RenderBlender documentation wiki!
+Welcome to the RenderBender documentation wiki!
 
 Use the panel on the side of the screen to navigate!
 
