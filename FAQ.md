@@ -1,7 +1,7 @@
 # FAQ
-## How do I import a Cheat Engine Preset Into RenderBlender
+## How do I import a Cheat Engine Preset Into RenderBender
 * File > Import old CE preset 
 
-# How do I export a RenderBlender Preset?
+# How do I export a RenderBender Preset?
 ## At the time of writing, there is no current way to export a preset.
 * This may come in the future
